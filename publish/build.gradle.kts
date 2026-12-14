@@ -7,7 +7,7 @@ plugins {
 }
 
 object PublicSdkConfig{
-    const val versionName = "1.1.8"
+    const val versionName = "1.1.9"
 }
 
 android {
